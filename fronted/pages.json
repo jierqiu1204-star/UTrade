@@ -1,0 +1,135 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/login",
+			"style" : 
+			{
+				"tabBarStyle":"custom"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style" : 
+			{
+				"tabBarStyle":"custom"
+			}
+		},
+
+		{
+			"path": "pages/home/home"
+		},
+		{
+			"path": "pages/SkillPublish/SkillPublish"
+		},
+		{
+			"path" : "pages/userInfo/userInfo",
+			"style" : 
+			{
+				"navigationBarTitleText" : "个人主页",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/myTrade/myTrade",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/myCoin/myCoin",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+
+		},
+		{
+			"path" : "pages/message/message",
+			"style" : 
+			{
+				"tabBar" : "custom"
+			}
+		},
+		{
+			"path" : "pages/chat/chat",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/balance/balance",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/SkillsInfo/SkillsInfo",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/ExchangeRequests/ExchangeRequests",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/SystemNotifications/SystemNotifications",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/RewardReminders/RewardReminders",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/CommentReminders/CommentReminders",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "UTrade",
+		"navigationBarBackgroundColor": "#ededed",
+		"backgroundColor": "#F8F8F8",
+		"navigationStyle":"custom"
+	},
+	"tabBar": {
+		"selectedColor": "#228BE6",
+		"color": "#228BE6",
+		"list": [
+			{
+				"text": "首页",
+				"pagePath": "pages/home/home", 
+				"iconPath": "/static/tabBarIcon/home_icon.png",
+				"selectedIconPath": "/static/tabBarIcon/home_icon_selected.png"
+			},
+			{
+				"text": "添加",
+				"pagePath":  "pages/SkillPublish/SkillPublish",
+				"iconPath": "/static/tabBarIcon/add_icon.png",
+				"selectedIconPath": "/static/tabBarIcon/add_icon.png"
+			},
+			{
+				"text": "个人主页",
+				"pagePath": "pages/userInfo/userInfo",
+				"iconPath": "/static/tabBarIcon/user_icon.png",
+				"selectedIconPath": "/static/tabBarIcon/user_icon_selected.png"
+			}
+		]
+	}
+}

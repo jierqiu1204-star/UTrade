@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${UTRADE_DB_URL:jdbc:mysql://localhost:3306/utrade?useSSL=false}
+    username: ${UTRADE_DB_USERNAME:root}
+    password: ${UTRADE_DB_PASSWORD:}

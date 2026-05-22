@@ -1,0 +1,17 @@
+.env
+.env.*
+*.log
+logs/
+node_modules/
+target/
+dist/
+build/
+unpackage/
+.idea/
+.vscode/
+*.tmp
+*.bak
+*.swp
+*.db
+*.sqlite
+*.sqlite3

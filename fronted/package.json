@@ -1,0 +1,24 @@
+{
+  "name": "fronted",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "npx uni -p h5",  
+    "dev:mp-weixin": "npx uni -p mp-weixin",
+    "build:h5": "uni build -p h5",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "dependencies": {
+    "@douyinfe/semi-ui": "^2.78.0",
+    "@kousum/semi-ui-vue": "^2.78.4",
+    "axios": "^1.8.4",
+    "echarts": "^5.6.0",
+    "pinia": "^3.0.2",
+    "uview-ui": "2.0.38"
+  }
+}
